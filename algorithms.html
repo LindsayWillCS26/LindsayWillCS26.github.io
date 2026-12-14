@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Algorithms & Data Structures | Lindsay Will</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a class="brand" href="index.html">Lindsay Will</a>
+      <nav>
+        <a href="index.html">Self-Assessment</a>
+        <a href="code-review.html">Code Review</a>
+        <a href="software-design.html">Software Design</a>
+        <a class="active" href="algorithms.html">Algorithms</a>
+        <a href="databases.html">Databases</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <span class="tag">Algorithms & Data Structures • CS 360</span>
+      <h1>InventoryTrackerPro (Android / SQLite)</h1>
+
+      <div class="btn-row" style="margin-bottom: 1.5rem;">
+        <a class="btn" href="https://github.com/YOUR_USERNAME/YOUR_CS360_ENHANCED_REPO" target="_blank" rel="noopener">View Enhanced Code</a>
+        <a class="btn btn-outline" href="https://github.com/YOUR_USERNAME/YOUR_CS360_ORIGINAL_REPO" target="_blank" rel="noopener">View Original Code</a>
+      </div>
+
+      <h2>Artifact Narrative</h2>
+      <p>
+        This artifact is InventoryTrackerPro, an Android mobile application developed in Java and XML with SQLite persistence during CS 360: Mobile Architecture and Programming in 2026. The original application allowed users to authenticate, add, update, and delete inventory items, and receive SMS threshold alerts when stock levels dropped below target quantities.
+      </p>
+      <p>
+        I included InventoryTrackerPro in the Algorithms and Data Structures category because real-world inventory management relies strongly on quick lookups, structured sorting, and efficient state updates as record counts grow. In the original implementation, inventory filtering and threshold checks relied on linear scans and repetitive database queries tied directly to UI lifecycle events, which created unnecessary overhead and limited search flexibility.
+      </p>
+      <p>
+        I enhanced the artifact by introducing structured in-memory indexing and optimized search, filtering, and sorting algorithms to streamline item retrieval and low-stock detection, while separating data-structure management from the Android RecyclerView adapter...and DatabaseHelper persistence layer, the app now perfomrs near-instant lookups, multi-criteria filtering and clean state synchronization without redudant database reads. These improvements demonstrate my ability to evaluate time and space complexity, select appropriate data structures and optimize mobile application responsiveness. 
+	Enhancing this artifact deepened my understanding of how algorithmic choices affect real-time user experience on resource-constrained mobile devices. A key challenge was keeping the in-memory data structures synchronized and SQLite transactions during rapid edits and deletions; implementing a single source of truth in the data repository solved synchronizaiton bugs and simplified UI updates. Feedback on edge-case handling aslo prompted me to refine boundary checks for zero-quantity items, duplicate SKUs and empty search queries.
+	This enhancement directly meets the following CS 499 course outcomes:
+•	Algorithmic Design and Trade-Off Evaluation: Analyzing lookup and sorting complexity to improve search and threshold-alert efficiency while managing memory overhead.
+•	Computing Techniques and Tools: Leveraging Java collections, SQLite indexing and Android architectural components to deliver responsive functionality.
+•	Security and Data integrity: Enforcing input constraints and parameterized SQLite queries to protect local inventory records from malformed inputs and SQL injection.
+
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Lindsay Will • <a href="https://github.com/YOUR_USERNAME" style="color: var(--accent);">GitHub Profile</a>
+  </footer>
+</body>
+</html>
