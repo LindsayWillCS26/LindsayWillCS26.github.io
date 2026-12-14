@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Software Design & Engineering | Lindsay Will</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a class="brand" href="index.html">Lindsay Will</a>
+      <nav>
+        <a href="index.html">Self-Assessment</a>
+        <a href="code-review.html">Code Review</a>
+        <a class="active" href="software-design.html">Software Design</a>
+        <a href="algorithms.html">Algorithms</a>
+        <a href="databases.html">Databases</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <span class="tag">Software Design & Engineering • CS 250</span>
+      <h1>CS 250 Java Application</h1>
+
+      <div class="btn-row" style="margin-bottom: 1.5rem;">
+        <a class="btn" href="https://github.com/YOUR_USERNAME/YOUR_CS250_ENHANCED_REPO" target="_blank" rel="noopener">View Enhanced Code</a>
+        <a class="btn btn-outline" href="https://github.com/YOUR_USERNAME/YOUR_CS250_ORIGINAL_REPO" target="_blank" rel="noopener">View Original Code</a>
+      </div>
+
+      <h2>Artifact Narrative</h2>
+      <p>
+        This artifact is a Java application originally developed during CS 250: Software Development Lifecycle in early 2026. The initial project focused on translating Agile user stories and acceptance criteria into functional software features, implementing core presentation logic and user-facing interactions around client requirements.
+      </p>
+      <p>
+        I selected this artifact for the Software Design and Engineering category because it demonstrates how stakeholder requirements translate directly into maintainable software architecture. While the original version met basic functional requirements, its logic was tightly coupled within monolithic methods, lacked defensive input validation, and had limited inline documentation for future maintainers.
+      </p>
+      <p>
+        
+        In order to enhance the artifact, I refactored the codebase using object-oriented design principles...and strict separation of concerns: which includes decoupling data models, business logic and presentation handling into modular, single responsibility class. I also added input validation guards, standardized error handling and comprehensive Javadoc/inline comments. These enhancements transformed a rigid prototype into an extensible, readable codebase and demonstrated my ability to apply software engineering best practices, modular architecture and requirement to code traceability.
+	Refactoring this project reinforced the value of designing for maintainability and change rather than just initial delivery. One of the main challenges was untangling interdependent UI and data-handling logic without breaking existing acceptance criteria; isolating responsibilities into clear interfaces and testing each module incrementally resolved that friction. Incorporating peer and instructor feedback around code organization and clarity further strengthened the structure and readability of the final design.
+	This enhancement directly meets the following CS 499 course outcomes:
+•	Collaborative Environments and Stakeholder Communication: Aligning modular architecture and clear documentation with user stories and team maintainability standards.
+•	Software Engineering Practices and Trade Offs: Applying separation of concerns and object-orientated design while balancing simplicity against extensibility.
+•	Security Mindset: Adding defensive input validation and structured exception handling to prevent unexpected runtime failures or malformed data states.
+
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Lindsay Will • <a href="https://github.com/YOUR_USERNAME" style="color: var(--accent);">GitHub Profile</a>
+  </footer>
+</body>
+</html>
