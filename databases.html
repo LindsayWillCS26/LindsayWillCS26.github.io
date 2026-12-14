@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Databases | Lindsay Will</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a class="brand" href="index.html">Lindsay Will</a>
+      <nav>
+        <a href="index.html">Self-Assessment</a>
+        <a href="code-review.html">Code Review</a>
+        <a href="software-design.html">Software Design</a>
+        <a href="algorithms.html">Algorithms</a>
+        <a class="active" href="databases.html">Databases</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <span class="tag">Databases • CS 340</span>
+      <h1>Animal Shelter CRUD Module & Analytics Dashboard</h1>
+
+      <div class="btn-row" style="margin-bottom: 1.5rem;">
+        <a class="btn" href="https://github.com/YOUR_USERNAME/YOUR_CS340_ENHANCED_REPO" target="_blank" rel="noopener">View Enhanced Code</a>
+        <a class="btn btn-outline" href="https://github.com/YOUR_USERNAME/YOUR_CS340_ORIGINAL_REPO" target="_blank" rel="noopener">View Original Code</a>
+      </div>
+
+      <h2>Artifact Narrative</h2>
+      <p>
+        This artifact is the Animal Shelter CRUD Module (<code>CRUD_Python_Module.py</code>) and Analytics Dashboard, originally created during CS 340: Client/Server Development in mid-2026. Built in Python using PyMongo and MongoDB, the initial script provided basic create, read, update, and delete operations to connect a shelter dataset to an interactive dashboard.
+      </p>
+      <p>
+        I selected this artifact for the Databases category due to its showcasing the full lifecycle of database engineering—moving from basic connectivity to secure, high-performance data operations and analytical querying. The original module accepted unvalidated query dictionaries, hardcoded connection credentials, relied on unindexed collection scans, and returned minimal diagnostic feedback when operations failed.
+      </p>
+      <p>
+        In order to enhance the artifact, I refactored the data-access layer with strict input and query operator validation (blocking unauthorized MongoDB operators), environment-variable credential management...compound database indexing on frequently queried fields, structured logging and a multi-stage aggregation pipelines for summary analytics. Thes improvements greatly boosted query performance, hardened the database interface against injection and misconfiguration and demonstrated practical NoSQL data modeling and defensive security skills.
+	Working through this database enhancement highlighted how closely performance optimization and defensive security reinforce each other. One notable challenge was designing query validation strict enough to reject unsafe NoSQL operators while still supporting flexible mult-field filtering for dashboard analytics; building an explicit allowlist of safe query keys and operators solved this cleanly. Incorporating milestone feedback around error visibility and testability also led to clearer exception handling and unit-testable CRUD methods.
+	This enhancement directly meets the following CS 499 outcomes:
+•	Security Mindset: Mitigating NoSQL injection risks, removing hardcoded credentials and implementing strict input validation and safe error handling.
+•	Computer Techniques and Tools: Utilizing MongoDB indexing, aggregation pipelines and PyMongo best practices to extract actionable insights efficiently.
+•	Design and Trade-off Evaluation: Balancing index storage overhead against read/filter speed and designing a clean data-access API for downstream dashboard consumers.
+
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 Lindsay Will • <a href="https://github.com/YOUR_USERNAME" style="color: var(--accent);">GitHub Profile</a>
+  </footer>
+</body>
+</html>
